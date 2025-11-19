@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APUSH Periods 1-3 Study Guide</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent1: #e74c3c;
+            --accent2: #2ecc71;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .period-navigation {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .period-btn {
+            padding: 1rem 2rem;
+            background-color: white;
+            border: 2px solid var(--secondary);
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: var(--secondary);
+        }
+        
+        .period-btn:hover, .period-btn.active {
+            background-color: var(--secondary);
+            color: white;
+        }
+        
+        .period-content {
+            display: none;
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+        }
+        
+        .period-content.active {
+            display: block;
+        }
+        
+        .period-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--light);
+        }
+        
+        .period-header h2 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .period-header .dates {
+            font-size: 1.2rem;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+        
+        .big-picture {
+            background-color: #f0f7ff;
+            padding: 1.5rem;
+            border-left: 4px solid var(--secondary);
+            margin-bottom: 2rem;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .key-concepts {
+            margin-bottom: 2rem;
+        }
+        
+        .key-concept {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .key-concept:last-child {
+            border-bottom: none;
+        }
+        
+        .key-concept h3 {
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .key-concept h3:before {
+            content: "•";
+            color: var(--accent1);
+            font-size: 2rem;
+            margin-right: 0.5rem;
+        }
+        
+        .sub-concept {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .sub-concept h4 {
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+        
+        .exam-tips {
+            background-color: #fff9e6;
+            padding: 1.5rem;
+            border-radius: 5px;
+            border-left: 4px solid #f1c40f;
+            margin-top: 2rem;
+        }
+        
+        .exam-tips h3 {
+            color: #d35400;
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .period-btn {
+                padding: 0.8rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AP U.S. History Study Guide</h1>
+        <p>Periods 1-3: 1491-1800 | The Meeting of Three Worlds to The Crisis of Empire</p>
+    </header>
+    
+    <div class="container">
+        <div class="period-navigation">
+            <button class="period-btn active" data-period="period1">Period 1</button>
+            <button class="period-btn" data-period="period2">Period 2</button>
+            <button class="period-btn" data-period="period3">Period 3</button>
+        </div>
+        
+        <!-- Period 1 Content -->
+        <div id="period1" class="period-content active">
+            <div class="period-header">
+                <h2>Period 1: The Meeting of Three Worlds</h2>
+                <div class="dates">1491 - 1607</div>
+            </div>
+            
+            <div class="big-picture">
+                <h3>Big Picture</h3>
+                <p>Before contact, Native American societies were diverse and complex. European exploration, initiated by Columbus, led to the Columbian Exchange, which dramatically reshaped the Americas, Europe, and Africa. The Spanish dominated early colonization, creating a caste system and exploiting native labor, which led to debates and resistance.</p>
+            </div>
+            
+            <div class="key-concepts">
+                <div class="key-concept">
+                    <h3>Pre-Columbian Native American Societies</h3>
+                    <div class="sub-concept">
+                        <h4>Diversity</h4>
+                        <p>Societies adapted to and transformed their environments.</p>
+                        <ul>
+                            <li><strong>Southwest (Pueblo):</strong> Maize (corn) cultivation, irrigation, permanent settlements (e.g., Adobe buildings).</li>
+                            <li><strong>Great Plains & Great Basin:</strong> Nomadic, hunter-gatherer lifestyles (e.g., Sioux hunting bison).</li>
+                            <li><strong>Northeast & Mississippi River Valley:</strong> Mixed agriculture and hunter-gatherer economies.</li>
+                            <li><strong>Northwest & California:</strong> Hunter-gatherer-fisher societies with settled communities.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="key-concept">
+                    <h3>European Exploration & the Columbian Exchange</h3>
+                    <div class="sub-concept">
+                        <h4>Motives for Exploration</h4>
+                        <p>The 3 G's – <strong>Gold</strong> (wealth), <strong>Glory</strong> (power), and <strong>God</strong> (spread Christianity).</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>Columbian Exchange</h4>
+                        <p>The transfer of people, animals, plants, diseases, and culture between the Old World and New World.</p>
+                        <ul>
+                            <li><strong>To Americas:</strong> Horses, cattle, smallpox/measles</li>
+                            <li><strong>To Europe:</strong> Maize, potatoes, tomatoes, tobacco</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="key-concept">
+                    <h3>Spanish Colonization & Labor Systems</h3>
+                    <div class="sub-concept">
+                        <h4>Spanish Empire</h4>
+                        <p>Focused on extracting wealth (gold, silver) and converting natives to Catholicism.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>Encomienda System</h4>
+                        <p>A system where the Spanish crown granted colonists land and native labor. Essentially a form of slavery.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>Caste System</h4>
+                        <p>A rigid, racial hierarchy defining status in Spanish colonies (Peninsulares, Creoles, Mestizos, Mulatos).</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="exam-tips">
+                <h3>Exam Focus for Period 1</h3>
+                <ul>
+                    <li><strong>Causation:</strong> Explain the causes and effects of the <strong>Columbian Exchange</strong>.</li>
+                    <li><strong>Comparison:</strong> Compare European colonizers (Spanish vs. French vs. English).</li>
+                    <li><strong>Comparison:</strong> Compare the arguments of <strong>Las Casas and Sepúlveda</strong>.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Period 2 Content -->
+        <div id="period2" class="period-content">
+            <div class="period-header">
+                <h2>Period 2: Patterns of Colonial Development</h2>
+                <div class="dates">1607 - 1754</div>
+            </div>
+            
+            <div class="big-picture">
+                <h3>Big Picture</h3>
+                <p>Various European powers (Spanish, French, Dutch, British) established colonies with distinct economic, political, and cultural characteristics. The British colonies developed into three distinct regions. The growth of slavery and conflict with Native Americans were constant themes, while the colonies began to develop a unique identity under Britain's policy of "salutary neglect."</p>
+            </div>
+            
+            <div class="key-concepts">
+                <div class="key-concept">
+                    <h3>European Colonial Models</h3>
+                    <div class="sub-concept">
+                        <h4>Spanish</h4>
+                        <p>Tight control, extraction of wealth, conversion of natives, caste system.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>French & Dutch</h4>
+                        <p>Few settlers, focused on fur trade. Relied on trade alliances and intermarriage with Native Americans.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>English</h4>
+                        <p>Large numbers of settlers. Focused on agriculture and permanent settlement. Often hostile relations with natives.</p>
+                    </div>
+                </div>
+                
+                <div class="key-concept">
+                    <h3>The British Colonial Regions</h3>
+                    <div class="sub-concept">
+                        <h4>Chesapeake (VA, MD) & North Carolina</h4>
+                        <p>Tobacco plantations, shift from indentured servants to African slavery after Bacon's Rebellion (1676).</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>New England (MA, RI, CT, NH)</h4>
+                        <p>Puritans seeking religious freedom, family-centered, mixed economy, town hall meetings.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>Middle Colonies (PA, NY, NJ, DE)</h4>
+                        <p>Extremely diverse, "Bread Basket" economy, religious tolerance (William Penn).</p>
+                    </div>
+                </div>
+                
+                <div class="key-concept">
+                    <h3>Transatlantic Trade & Mercantilism</h3>
+                    <div class="sub-concept">
+                        <h4>Mercantilism</h4>
+                        <p>Economic theory that colonies exist to enrich the mother country.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>Triangular Trade</h4>
+                        <p>Complex trade network between the Americas, Europe, and Africa.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>Salutary Neglect</h4>
+                        <p>British policy of loosely enforcing trade laws, allowing colonies to develop self-government.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="exam-tips">
+                <h3>Exam Focus for Period 2</h3>
+                <ul>
+                    <li><strong>Causation:</strong> Explain the causes for the growth of slavery and the Atlantic slave trade.</li>
+                    <li><strong>Causation:</strong> Explain the causes and effects of the First Great Awakening.</li>
+                    <li><strong>Comparison:</strong> Compare and contrast the British colonial regions.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Period 3 Content -->
+        <div id="period3" class="period-content">
+            <div class="period-header">
+                <h2>Period 3: The Crisis of Empire, Revolution, and Nation-Building</h2>
+                <div class="dates">1754 - 1800</div>
+            </div>
+            
+            <div class="big-picture">
+                <h3>Big Picture</h3>
+                <p>British victory in the French and Indian War led to renewed efforts to control the colonies, sparking colonial resistance and the American Revolution. The new nation struggled under the weak Articles of Confederation before adopting the Constitution. The presidencies of Washington and Adams established the new government but also saw the rise of the first political parties.</p>
+            </div>
+            
+            <div class="key-concepts">
+                <div class="key-concept">
+                    <h3>The French and Indian War & Its Aftermath</h3>
+                    <div class="sub-concept">
+                        <h4>Cause</h4>
+                        <p>Competition between Britain and France over the Ohio River Valley.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>Effects</h4>
+                        <ul>
+                            <li>British victory removes France from North America</li>
+                            <li>Huge British debt leads to end of salutary neglect</li>
+                            <li>Proclamation of 1763 angers colonists</li>
+                            <li>New taxes (Sugar Act, Stamp Act, etc.) spark resistance</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="key-concept">
+                    <h3>The American Revolution</h3>
+                    <div class="sub-concept">
+                        <h4>Causes</h4>
+                        <p>"No taxation without representation," Enlightenment ideas, Thomas Paine's Common Sense.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>Declaration of Independence (1776)</h4>
+                        <p>Articulated Enlightenment ideals of consent of the governed and unalienable rights.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>Key to American Victory</h4>
+                        <p>Familiarity with land, guerrilla tactics, strong leadership, and crucial French aid after Saratoga.</p>
+                    </div>
+                </div>
+                
+                <div class="key-concept">
+                    <h3>The Articles of Confederation & The Constitution</h3>
+                    <div class="sub-concept">
+                        <h4>Articles of Confederation (Weaknesses)</h4>
+                        <p>No power to tax, no executive or judicial branch, could not regulate trade.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>Constitutional Convention (1787)</h4>
+                        <p>Great Compromise (bicameral legislature), Three-Fifths Compromise.</p>
+                    </div>
+                    <div class="sub-concept">
+                        <h4>Ratification Debate</h4>
+                        <p>Federalists (supported Constitution) vs. Anti-Federalists (demanded Bill of Rights).</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="exam-tips">
+                <h3>Exam Focus for Period 3</h3>
+                <ul>
+                    <li><strong>Causation:</strong> Explain the effects of the French and Indian War.</li>
+                    <li><strong>Causation:</strong> Explain the causes of the American Revolution.</li>
+                    <li><strong>Continuity/Change:</strong> Explain how American ideas about government changed from the Articles to the Constitution.</li>
+                    <li><strong>Comparison:</strong> Compare the beliefs of the Federalists and Democratic-Republicans.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>AP U.S. History Study Guide | Based on AP Curriculum Framework</p>
+            <p>Use this guide to structure your review and ensure you hit all the major points.</p>
+        </div>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const periodButtons = document.querySelectorAll('.period-btn');
+            const periodContents = document.querySelectorAll('.period-content');
+            
+            periodButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetPeriod = this.getAttribute('data-period');
+                    
+                    // Update active button
+                    periodButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Show target period content
+                    periodContents.forEach(content => {
+                        content.classList.remove('active');
+                        if (content.id === targetPeriod) {
+                            content.classList.add('active');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
